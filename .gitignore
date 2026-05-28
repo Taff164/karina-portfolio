@@ -1,0 +1,23 @@
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editor / IDE
+.vscode/
+.idea/
+*.sublime-workspace
+*.code-workspace
+
+# Logs & temp
+*.log
+*.tmp
+*.bak
+
+# Node (if ever used)
+node_modules/
+npm-debug.log*
+
+# Build output (if ever used)
+dist/
+build/
